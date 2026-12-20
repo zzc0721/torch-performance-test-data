@@ -193,3 +193,19 @@
 | AMD Radeon RX 9070 XT | 17.46 | N/A | 124.64 | 125.21 | 实体机；WSL Ubuntu 24 + Python 3.12.14 + PyTorch 2.12.0+rocm7.14.0；benchmark v2.0 | [V1Eerie](https://github.com/V1Eerie) |
 | NVIDIA GeForce RTX 4070 Ti SUPER | 30.27 | 46.52 | 92.17 | 92.21 | 实体机；Python 3.13.16 + PyTorch 2.7.0+cu128；benchmark v2.0 | [kimio1998](https://github.com/kimio1998) |
 | NVIDIA A10 | 14.93 | 36.64 | 72.72 | 76.02 | Modelscope Notebook；Python 3.12.13 + PyTorch 2.13.0+cu130；benchmark v2.0 | [AnteriorTAg127](https://github.com/AnteriorTAg127) |
+| NVIDIA GeForce GTX 1070 Ti | 7.59 | N/A | 7.55 | 4.05 | 实体机；Python 3.11.9 + PyTorch 2.6.0+cu124；benchmark v1（原 TF32 列 7.59 为 FP32 重复值） | [SakuraiFubuki](https://github.com/SakuraiFubuki) |
+| NVIDIA GeForce GTX 1070 Ti (超频) | 8.15 | N/A | 8.07 | 4.44 | 实体机；超频（核心 1607→1775MHz，显存 2002→2100MHz，功耗上限 134%）；Python 3.11.9 + PyTorch 2.6.0+cu124；benchmark v1（原 TF32 列 8.12 为 FP32 重复值） | [SakuraiFubuki](https://github.com/SakuraiFubuki) |
+| NVIDIA GeForce RTX 5070 | 22.51 | 32.94 | 65.95 | 65.40 | 未备注；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1 | [lukezzt8](https://github.com/lukezzt8) |
+| NVIDIA GeForce RTX 5070 Ti Laptop GPU | 18.95 | 27.52 | 53.29 | 54.97 | 笔记本；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1 | [LC071001](https://github.com/LC071001) |
+| NVIDIA GeForce RTX 5070 Laptop GPU | 15.15 | 24.05 | 47.34 | 48.37 | 笔记本；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1 | [Mira](https://github.com/Cirno-Mira) |
+| AMD Radeon RX 6600 XT | 8.64 | N/A | 16.11 | 3.13 | 实体机；Python 3.10.20 + PyTorch 2.11.0+rocm10.1.0a20260806；benchmark v1（原 TF32 列 8.65 为 FP32 重复值） | [zhuweiming100](https://github.com/zhuweiming100) |
+| NVIDIA GeForce RTX 5090 | 56.84 | 91.06 | 179.02 | 178.86 | 实体机；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1（成绩低于常见 5090，疑似降频或后台负载） | [skaaadiii](https://github.com/skaaadiii) |
+| NVIDIA GeForce RTX 5080 Laptop GPU | 20.14 | 33.95 | 66.04 | 69.43 | 笔记本；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1 | [Sakuraleiying](https://github.com/Sakuraleiying) |
+| NVIDIA TITAN Xp | 9.75 | N/A | 10.32 | 5.42 | 实体机；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1（原 TF32 列 9.60 为 FP32 重复值） | [20188863559](https://github.com/20188863559) |
+| NVIDIA GeForce RTX 5060 | 12.00 | 18.62 | 34.18 | 34.20 | 实体机；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1 | [yuzhouyu-byte](https://github.com/yuzhouyu-byte) |
+| NVIDIA RTX PRO 6000 Blackwell Workstation Edition | 80.88 | 214.34 | 429.19 | 435.61 | 未备注；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1（4096 FP32 波动至 25.55，仅供参考） | [l-117](https://github.com/l-117) |
+| NVIDIA GeForce RTX 4060 Ti (疑似 gpu-unlock) | 11.70 | 33.51 | 67.68 | 70.23 | 未备注；疑似 gpu-unlock（未申报，TF32/FP16/BF16 显著高于原厂）；Python 3.10.20 + PyTorch 2.7.1+cu128；benchmark v1 | [uikeya](https://github.com/uikeya) |
+| NVIDIA GeForce RTX 4070 SUPER (gpu-unlock) | 24.17 | 57.13 | 117.09 | 123.61 | 未备注；gpu-unlock；Python 3.14.4 + PyTorch 2.15.0+cu132；benchmark v2.0 | [justforaprogramm](https://github.com/justforaprogramm) |
+| NVIDIA GeForce RTX 3090 (gpu-unlock) | 25.00 | 62.95 | 125.16 | 128.77 | 实体机；gpu-unlock；Python 3.12.3 + PyTorch 2.7.0+cu128；benchmark v2.0 | [Y1ZzLu](https://github.com/Y1ZzLu) |
+| NVIDIA GeForce RTX 3090 (疑似 gpu-unlock) | 25.14 | 64.01 | 127.02 | 130.19 | 未备注；疑似 gpu-unlock（未申报，TF32/FP16/BF16 显著高于原厂）；Python 3.13.1 + PyTorch 2.7.0+cu128；benchmark v2.0 | [pervrosen](https://github.com/pervrosen) |
+| Tesla V100-SXM2-16GB (volta-forever) | 14.86 | N/A | 99.58 | 83.66 | 实体机；Windows Server 2022 + Python 3.12.10 + PyTorch 2.14.1+cu130；经 volta-forever 兼容层在 sm_70 上运行；benchmark v2.0 | [myxxr](https://github.com/myxxr) |
