@@ -189,3 +189,7 @@
 | Apple MPS | 4.28 | 4.36 | 4.75 | 2.30 | 笔记本；Python 3.12.9 + PyTorch 2.7.0 + MPS | [salvere002](https://github.com/salvere002) |
 | NVIDIA Tesla V100S-PCIE-32GB | 13.38 | N/A | 85.18 | 9.83 | PVE 虚拟机显卡直通；benchmark v2.0；Python 3.13.5 + PyTorch 2.7.1+cu118（CUDA 11.8） | [dayi](https://github.com/rabbit-dayi) |
 | NVIDIA Tesla V100S-PCIE-32GB | 13.42 | N/A | 88.06 | 9.83 | PVE 虚拟机显卡直通；benchmark v2.0；Python 3.13.5 + PyTorch 2.6.0+cu124（CUDA 12.4） | [dayi](https://github.com/rabbit-dayi) |
+| AMD Instinct MI210 | 33.68 | N/A | 127.16 | 130.83 | 实体机；Python 3.12.13 + PyTorch 2.13.0+rocm7.2；benchmark v2.0 | [jimtjames](https://github.com/jimtjames) |
+| AMD Radeon RX 9070 XT | 17.46 | N/A | 124.64 | 125.21 | 实体机；WSL Ubuntu 24 + Python 3.12.14 + PyTorch 2.12.0+rocm7.14.0；benchmark v2.0 | [V1Eerie](https://github.com/V1Eerie) |
+| NVIDIA GeForce RTX 4070 Ti SUPER | 30.27 | 46.52 | 92.17 | 92.21 | 实体机；Python 3.13.16 + PyTorch 2.7.0+cu128；benchmark v2.0 | [kimio1998](https://github.com/kimio1998) |
+| NVIDIA A10 | 14.93 | 36.64 | 72.72 | 76.02 | Modelscope Notebook；Python 3.12.13 + PyTorch 2.13.0+cu130；benchmark v2.0 | [AnteriorTAg127](https://github.com/AnteriorTAg127) |
